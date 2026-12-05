@@ -9,8 +9,9 @@ spot 43602.51, Kraken last 43568.50 with a 24-hour VWAP of
 48253.60, CoinGecko 43599 and down 9.30 percent on the day.
 Saturday's flush rejected the high yet held the low, price
 sits just under the 24-hour VWAP, and thin Sunday books plus
-Monday short covering point to a reclaim and a close just
-above that VWAP.
+Monday short covering point to a reclaim of that VWAP, held
+into Monday's close, which puts the call just above the level
+rather than at a round number.
 """
 
 import os
@@ -19,7 +20,7 @@ import sys
 
 def build_call():
     price = "Binance BTC/USDT closes 7 December at $43,931, "
-    level = "reclaiming the 24-hour VWAP at $43,867 "
+    level = "reclaiming the 24-hour VWAP at $43,867 and holding it into the close "
     flow = "as thin Sunday books and Monday short covering "
     pattern = "unwind Saturday's flush, which rejected the day's high yet held its low."
     return price + level + flow + pattern
